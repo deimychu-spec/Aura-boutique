@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Boutique | Perfumes</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1> Aura Boutique </h1>
+    <nav>
+      <a href="inicio.html">Inicio</a>
+      <a href="labiales.html">Labiales</a>
+      <a href="bolsas.html">Bolsas</a>
+      <a href="perfumes.html" class="activo">Perfumes</a>
+      <a href="accesorios.html">Accesorios</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Fragancias y Perfumes</h2>
+    <p>Encuentra el aroma que mejor va con tu personalidad.</p>
+
+    <div class="grid-productos">
+      <div class="tarjeta">
+        <div class="icono-producto">🌸</div>
+        <h3>Aura Floral (100 ml)</h3>
+        <p>Notas de jazmín, peonía blanca y un toque cítrico.</p>
+        <p class="precio">$1,150 MXN</p>
+        <button onclick="agregarAlCarrito('Aura Floral', 1150)">Agregar al carrito</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono-producto">🍦</div>
+        <h3>Dulce Vainilla (100 ml)</h3>
+        <p>Aroma cálido con vainilla de Madagascar y caramelo suave.</p>
+        <p class="precio">$1,050 MXN</p>
+        <button onclick="agregarAlCarrito('Dulce Vainilla', 1050)">Agregar al carrito</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono-producto">🌲</div>
+        <h3>Noche Mística (100 ml)</h3>
+        <p>Notas intensas de ámbar, sándalo y frutos rojos.</p>
+        <p class="precio">$1,290 MXN</p>
+        <button onclick="agregarAlCarrito('Noche Mística', 1290)">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="caja-carrito">
+      <p>🛍️ Artículos seleccionados: <strong id="contador-carrito">0</strong> | Total: <strong>$<span id="total-carrito">0</span> MXN</strong></p>
+      <button onclick="vaciarCarrito()" class="boton-secundario">Vaciar carrito</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aura Boutique - Semestre 5</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

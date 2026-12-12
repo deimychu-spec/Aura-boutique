@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Boutique | Accesorios</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1> Aura Boutique </h1>
+    <nav>
+      <a href="inicio.html">Inicio</a>
+      <a href="labiales.html">Labiales</a>
+      <a href="bolsas.html">Bolsas</a>
+      <a href="perfumes.html">Perfumes</a>
+      <a href="accesorios.html" class="activo">Accesorios</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Accesorios</h2>
+    <p>Los detalles finales para elevar cualquier look.</p>
+
+    <div class="grid-productos">
+      <div class="tarjeta">
+        <div class="icono-producto">🕶️</div>
+        <h3>Lentes de Sol Cat-Eye</h3>
+        <p>Protección UV400 con armazón estilo retro.</p>
+        <p class="precio">$390 MXN</p>
+        <button onclick="agregarAlCarrito('Lentes Cat-Eye', 390)">Agregar al carrito</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono-producto">📿</div>
+        <h3>Collar Perlas Minimal</h3>
+        <p>Chapa de oro de 18k con perlas cultivadas.</p>
+        <p class="precio">$450 MXN</p>
+        <button onclick="agregarAlCarrito('Collar Perlas Minimal', 450)">Agregar al carrito</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono-producto">🧣</div>
+        <h3>Mascada de Seda</h3>
+        <p>Estampado floral ligero para el cuello o tu bolsa.</p>
+        <p class="precio">$290 MXN</p>
+        <button onclick="agregarAlCarrito('Mascada de Seda', 290)">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <!-- Formulario sencillo validado con JavaScript -->
+    <section class="formulario-seccion">
+      <h3>¿Buscas algo especial? Escríbenos</h3>
+      <form onsubmit="enviarConsulta(event)">
+        <label for="nombre">Tu nombre:</label>
+        <input type="text" id="nombre" placeholder="Ej. Sofía López" required>
+
+        <label for="producto">Artículo de interés:</label>
+        <select id="producto">
+          <option value="Labiales">Labiales</option>
+          <option value="Bolsas">Bolsas</option>
+          <option value="Perfumes">Perfumes</option>
+          <option value="Accesorios">Accesorios</option>
+        </select>
+
+        <button type="submit">Enviar mensaje</button>
+      </form>
+      <p id="respuesta-formulario" class="texto-destacado"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aura Boutique -Semestre 5</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

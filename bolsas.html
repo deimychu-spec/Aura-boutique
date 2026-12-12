@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Boutique | Bolsas</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1> Aura Boutique </h1>
+    <nav>
+      <a href="inicio.html">Inicio</a>
+      <a href="labiales.html">Labiales</a>
+      <a href="bolsas.html" class="activo">Bolsas</a>
+      <a href="perfumes.html">Perfumes</a>
+      <a href="accesorios.html">Accesorios</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Bolsas de Temporada</h2>
+    <p>Comodidad y elegancia para llevar todo lo que necesitas.</p>
+
+    <div class="grid-productos">
+      <div class="tarjeta">
+        <div class="icono-producto">👜</div>
+        <h3>Bolsa Tote Clásica</h3>
+        <p>Amplia, color beige con asas reforzadas para uso diario.</p>
+        <p class="precio">$850 MXN</p>
+        <button onclick="agregarAlCarrito('Bolsa Tote Clásica', 850)">Agregar al carrito</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono-producto">👛</div>
+        <h3>Crossbody Negra</h3>
+        <p>Correa ajustable y detalles dorados minimalistas.</p>
+        <p class="precio">$690 MXN</p>
+        <button onclick="agregarAlCarrito('Crossbody Negra', 690)">Agregar al carrito</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono-producto">👝</div>
+        <h3>Clutch de Noche</h3>
+        <p>Bolsa de mano compacta con cadena desmontable.</p>
+        <p class="precio">$540 MXN</p>
+        <button onclick="agregarAlCarrito('Clutch de Noche', 540)">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <div class="caja-carrito">
+      <p>🛍️ Artículos seleccionados: <strong id="contador-carrito">0</strong> | Total: <strong>$<span id="total-carrito">0</span> MXN</strong></p>
+      <button onclick="vaciarCarrito()" class="boton-secundario">Vaciar carrito</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aura Boutique - Semestre 5</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

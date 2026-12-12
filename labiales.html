@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Boutique | Labiales</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1> Aura Boutique </h1>
+    <nav>
+      <a href="inicio.html">Inicio</a>
+      <a href="labiales.html" class="activo">Labiales</a>
+      <a href="bolsas.html">Bolsas</a>
+      <a href="perfumes.html">Perfumes</a>
+      <a href="accesorios.html">Accesorios</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Colección de Labiales</h2>
+    <p>Fórmulas hidratantes con pigmentación intensa.</p>
+
+    <div class="grid-productos">
+      <div class="tarjeta">
+        <div class="icono-producto">💄</div>
+        <h3>Labial Rojo Terciopelo</h3>
+        <p>Acabado mate suave que no reseca los labios.</p>
+        <p class="precio">$250 MXN</p>
+        <button onclick="agregarAlCarrito('Labial Rojo Terciopelo', 250)">Agregar al carrito</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono-producto">💋</div>
+        <h3>Gloss Rosa Nude</h3>
+        <p>Brillo efecto espejo con aceite de jojoba.</p>
+        <p class="precio">$220 MXN</p>
+        <button onclick="agregarAlCarrito('Gloss Rosa Nude', 220)">Agregar al carrito</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="icono-producto">👄</div>
+        <h3>Labial Vino Intenso</h3>
+        <p>Ideal para eventos de noche, duración de 12 horas.</p>
+        <p class="precio">$280 MXN</p>
+        <button onclick="agregarAlCarrito('Labial Vino Intenso', 280)">Agregar al carrito</button>
+      </div>
+    </div>
+
+    <!-- Resumen rápido del carrito -->
+    <div class="caja-carrito">
+      <p>🛍️ Artículos seleccionados: <strong id="contador-carrito">0</strong> | Total: <strong>$<span id="total-carrito">0</span> MXN</strong></p>
+      <button onclick="vaciarCarrito()" class="boton-secundario">Vaciar carrito</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aura Boutique - Semestre 5</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
